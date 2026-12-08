@@ -58,13 +58,3 @@ references are built from the passages it cites.
 | `tests/` | Test set and misleading-instruction PDF |
 | `results/` | Retrieval check and evaluation report |
 
-## Demonstration
-
-Add your video link here.
-
-## Limitations
-
-- Only text-based PDFs.
-- Documents are kept in memory and reloaded each session.
-- Summaries and practice questions use at most the first 60,000 characters.
-- The sample documents are short, so the evaluation is a small test.
