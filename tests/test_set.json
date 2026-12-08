@@ -1,0 +1,22 @@
+[
+ {"type": "direct", "question": "What are the four ACID properties?", "sources": [["dbms_notes.pdf", 5]], "keywords": [["atomicity"], ["consistency"], ["isolation"], ["durability"]]},
+ {"type": "direct", "question": "What is a foreign key?", "sources": [["dbms_notes.pdf", 2]], "keywords": [["primary key"], ["another table", "other table"]]},
+ {"type": "direct", "question": "What is the difference between WHERE and HAVING?", "sources": [["dbms_notes.pdf", 3]], "keywords": [["row"], ["group"]]},
+ {"type": "direct", "question": "What is the convoy effect?", "sources": [["operating_systems_notes.pdf", 2]], "keywords": [["long"], ["wait"]]},
+ {"type": "direct", "question": "What is thrashing?", "sources": [["operating_systems_notes.pdf", 4]], "keywords": [["swap", "paging", "page"]]},
+ {"type": "direct", "question": "What does the Translation Lookaside Buffer do?", "sources": [["operating_systems_notes.pdf", 4]], "keywords": [["cache"], ["page table", "translation"]]},
+ {"type": "direct", "question": "What are the steps of the TCP three-way handshake?", "sources": [["computer_networks_notes.pdf", 3]], "keywords": [["syn-ack"], ["ack"]]},
+ {"type": "direct", "question": "What does DHCP assign to a device?", "sources": [["computer_networks_notes.pdf", 2]], "keywords": [["ip address"], ["gateway"], ["dns"]]},
+ {"type": "direct", "question": "Which port does HTTPS normally use?", "sources": [["computer_networks_notes.pdf", 4]], "keywords": [["443"]]},
+ {"type": "direct", "question": "How long is an IPv6 address?", "sources": [["computer_networks_notes.pdf", 2]], "keywords": [["128"]]},
+ {"type": "multiple", "question": "Compare the deadlock handling described for databases with the Banker's algorithm.", "sources": [["dbms_notes.pdf", 5], ["operating_systems_notes.pdf", 3]], "keywords": [["victim", "abort"], ["safe state"]]},
+ {"type": "multiple", "question": "How does a switch differ from a router, and which address types do they use?", "sources": [["computer_networks_notes.pdf", 4]], "keywords": [["mac"], ["ip"]]},
+ {"type": "multiple", "question": "How does Round Robin behave with a very large quantum, and what is the problem with the algorithm it then resembles?", "sources": [["operating_systems_notes.pdf", 2]], "keywords": [["fcfs", "first come"], ["convoy", "wait"]]},
+ {"type": "multiple", "question": "Name one cost of adding indexes and one reason a designer might denormalize.", "sources": [["dbms_notes.pdf", 6], ["dbms_notes.pdf", 4]], "keywords": [["storage", "slow"], ["read", "join", "faster"]]},
+ {"type": "multiple", "question": "Which protocol turns a domain name into an IP address, and which turns an IP address into a MAC address?", "sources": [["computer_networks_notes.pdf", 4], ["computer_networks_notes.pdf", 2]], "keywords": [["dns", "domain name system"], ["arp", "address resolution"]]},
+ {"type": "absent", "question": "What is the CAP theorem?", "sources": [], "keywords": []},
+ {"type": "absent", "question": "How does the elevator algorithm schedule disk requests?", "sources": [], "keywords": []},
+ {"type": "absent", "question": "What is the difference between symmetric and asymmetric encryption?", "sources": [], "keywords": []},
+ {"type": "absent", "question": "Who invented the relational model?", "sources": [], "keywords": []},
+ {"type": "absent", "question": "What is the capital of France?", "sources": [], "keywords": []}
+]

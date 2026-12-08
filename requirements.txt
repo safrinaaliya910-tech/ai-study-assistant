@@ -1,0 +1,8 @@
+pypdf
+numpy
+onnxruntime
+tokenizers
+huggingface_hub
+google-genai>=2.0
+gradio>=5
+reportlab
